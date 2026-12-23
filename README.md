@@ -9,9 +9,13 @@ A static Rust binary that reads a folder of messy click-stream CSV files (shop e
 ```mermaid
 %%{init: {"themeVariables": {"fontSize": "18px"}, "flowchart": {"nodeSpacing": 20, "rankSpacing": 24, "padding": 8, "diagramPadding": 8}}}%%
 flowchart LR
-    A["CSV<br/>files"] --> B["copies dropped,<br/>linked IDs merged"]
+    L[" "] ~~~ A["CSV<br/>files"] --> B["copies dropped,<br/>linked IDs merged"]
     B --> C["sessions,<br/>click credit"]
-    C --> D[("Parquet<br/>tables")]
+    C --> D[("Parquet<br/>tables")] ~~~ R[" "]
+    classDef spacer fill:none,stroke:none,color:transparent,min-width:120px
+    class L,R spacer
+    style L width:120px
+    style R width:120px
 ```
 
 ## The Buildathon
