@@ -26,8 +26,8 @@ The [Shopping Sessions track](https://www.joinbuilders.org/buildathon/tracks/sho
 
 - An entry is a public GitHub repository with a Dockerfile at its root. The scorer builds and runs that container on the track's data, and both output tables must match the expected ones exactly.
 - The score is the container's run time. Lower wins, and equal times rank the earlier submission first.
-- During the event each team had two submissions an hour on a practice board timed on a fixed practice event set.
-- For the final, the chosen commit is rebuilt and timed three times on a new, larger event set, with a 3-minute cap per run.
+- During the event each team had two submissions an hour on a practice board timed on 20 million hidden events.
+- For the final, the chosen commit is rebuilt and timed three times on 60 million new events, with a 3-minute cap per run.
 
 ## Result
 
