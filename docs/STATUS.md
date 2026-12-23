@@ -1,6 +1,6 @@
 # Results
 
-The track timed each submission's container on about 20 million practice events; lower wins. The team made 11 scored submissions between November 20 and 21, 2026, and entered the fastest, 0.85 s, as its final.
+The track timed each submission's container on 20 million practice events; lower wins. The team made 11 scored submissions between November 20 and 21, 2026, and entered the fastest, 0.85 s, as its final.
 
 | # | Receipt | Commit | Change | Time |
 |---|---|---|---|---|

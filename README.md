@@ -20,14 +20,14 @@ flowchart LR
 
 ## The Buildathon
 
-The [Builders Buildathon](https://www.joinbuilders.org/buildathon) ran from November 20 to 22, 2026. Builders, a student-run nonprofit at Ohio State for startups and entrepreneurship, hosted it with an in-person kickoff and closing ceremony on campus and the option to take part fully online. Students from any school could enter, solo or in teams of up to two. Each of its four tracks offered a $5,000 prize, winner take all.
+The [Builders Buildathon](https://www.joinbuilders.org/buildathon) ran from November 20 to 22, 2026. Builders, a student-run nonprofit at Ohio State for startups and entrepreneurship, hosted it with an in-person kickoff and closing ceremony on campus and the option to take part fully online. Entry was open to students from any school, solo or in teams of up to two. Each of its four tracks offered a $5,000 prize, winner take all.
 
 The [Shopping Sessions track](https://www.joinbuilders.org/buildathon/tracks/shopping-sessions), hosted by Databricks, was a speed contest:
 
 - An entry is a public GitHub repository with a Dockerfile at its root. The scorer builds and runs that container on the track's data, and both output tables must match the expected ones exactly.
 - The score is the container's run time. Lower wins, and equal times rank the earlier submission first.
-- During the event each team could submit twice an hour to a practice board timed on about 20 million events.
-- For the final, the chosen commit is rebuilt and timed three times on about 60 million new events, with a 3-minute cap per run.
+- During the event each team had two submissions an hour on a practice board timed on 20 million events.
+- For the final, the chosen commit is rebuilt and timed three times on 60 million new events, with a 3-minute cap per run.
 
 ## Result
 
@@ -58,7 +58,7 @@ The [Shopping Sessions track](https://www.joinbuilders.org/buildathon/tracks/sho
 2. User IDs of up to 10 characters pack into one 64-bit key whose order matches byte order; longer or unusual IDs are interned.
 3. Links merge user IDs into persons with union-find; each person is named by its byte-wise smallest ID.
 4. Events are spread over buckets by event ID, so each group of copies is deduplicated and validated in one place; the surviving events then move to per-person buckets.
-5. Each person's events fall into 30-minute slots, and sessions are cut between consecutive occupied slots that are not neighbors or whose facing events are more than 30 minutes apart, so no event sort is needed. Each session is credited to the latest valid click in the 7 days up to its start, or to `organic`, and campaign assists are counted from the same clicks.
+5. Each person's events fall into 30-minute slots, and sessions are cut between consecutive occupied slots that are not neighbors or whose facing events are over 30 minutes apart, so no event sort is needed. Each session is credited to the latest valid click in the 7 days up to its start, or to `organic`, and campaign assists are counted from the same clicks.
 6. Each thread writes its own `user_daily` Parquet file a row group at a time between buckets; `campaign_daily` is written as one part per thread, all at once.
 
 ## Correctness checks

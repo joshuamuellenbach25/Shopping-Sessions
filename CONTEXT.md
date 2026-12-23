@@ -27,7 +27,7 @@ A line of `links/*.csv` naming two user IDs of one person.
 _Avoid_: edge, identity link, alias pair
 
 **Window**:
-The dataset's half-open time range `[window_start, window_end)` from manifest.json. Events must start inside it; clicks may start up to 7 days before it.
+The dataset's half-open time range `[window_start, window_end)` from manifest.json. Events must start inside it; clicks can start up to 7 days before it.
 _Avoid_: period, date range
 
 ### Identity
@@ -55,7 +55,7 @@ A kept copy that passes every check in rules.md "Events" step 3: user ID present
 _Avoid_: good event, clean event
 
 **Late event**:
-A valid event ingested more than 24 hours after its timestamp. Dropped.
+A valid event ingested over 24 hours after its timestamp. Dropped.
 
 **Surviving event**:
 A valid event that is not late. Only surviving events form sessions.
