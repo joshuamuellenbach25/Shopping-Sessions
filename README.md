@@ -7,7 +7,7 @@ A static Rust binary that reads a folder of messy click-stream CSV files (shop e
 ## From CSV files to tables
 
 ```mermaid
-%%{init: {"themeVariables": {"fontSize": "18px"}, "flowchart": {"nodeSpacing": 20, "rankSpacing": 24, "padding": 8, "diagramPadding": 8}}}%%
+%%{init: {"themeCSS": "* { filter: none !important; box-shadow: none !important; }", "themeVariables": {"fontSize": "18px"}, "flowchart": {"nodeSpacing": 20, "rankSpacing": 24, "padding": 8, "diagramPadding": 8}}}%%
 flowchart LR
     L[" "] ~~~ A["CSV<br/>files"] --> B["copies dropped,<br/>linked IDs merged"]
     B --> C["sessions,<br/>click credit"]
