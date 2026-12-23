@@ -4,6 +4,17 @@
 
 A static Rust binary that reads a folder of messy click-stream CSV files (shop events, ad clicks, identity links and two lookup tables) and writes two exact Parquet tables: `user_daily` and `campaign_daily`. Team BackwardsDeployeds built it for the Databricks Shopping Sessions track of the Builders Buildathon, where the fastest exactly correct run wins.
 
+## From CSV files to tables
+
+```mermaid
+%%{init: {"themeVariables": {"fontSize": "18px"}, "flowchart": {"nodeSpacing": 20, "rankSpacing": 22, "padding": 8, "diagramPadding": 8}}}%%
+flowchart LR
+    A["CSV<br/>files"] --> B["persons<br/>from links"]
+    B --> C["events<br/>deduplicated"]
+    C --> D["sessions,<br/>click credit"]
+    D --> E[("Parquet<br/>tables")]
+```
+
 ## The Buildathon
 
 The [Builders Buildathon](https://www.joinbuilders.org/buildathon) ran from November 20 to 22, 2026. Builders, a student-run nonprofit at Ohio State for startups and entrepreneurship, hosted it with an in-person kickoff and closing ceremony on campus and the option to take part fully online. Students from any school could enter, solo or in teams of up to two. Each of its four tracks offered a $5,000 prize, winner take all.
