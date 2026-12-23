@@ -1,6 +1,6 @@
 # Shopping Sessions solver
 
-[![tests](https://github.com/joshuamuellenbach25/Databricks---Shopping-Sessions/actions/workflows/tests.yml/badge.svg)](https://github.com/joshuamuellenbach25/Databricks---Shopping-Sessions/actions/workflows/tests.yml)
+[![tests](https://github.com/joshuamuellenbach25/Shopping-Sessions/actions/workflows/tests.yml/badge.svg)](https://github.com/joshuamuellenbach25/Shopping-Sessions/actions/workflows/tests.yml)
 
 A static Rust binary that reads a folder of messy click-stream CSV files (shop events, ad clicks, identity links and two lookup tables) and writes two exact Parquet tables: `user_daily` and `campaign_daily`. Team BackwardsDeployeds built it for the Databricks Shopping Sessions track of the Builders Buildathon, where the fastest exactly correct run wins.
 
