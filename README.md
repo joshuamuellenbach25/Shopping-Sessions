@@ -63,6 +63,8 @@ The [Shopping Sessions track](https://www.joinbuilders.org/buildathon/tracks/sho
 
 ## Correctness checks
 
+Before the fixture and dev-set checks: install Polars for the Python scripts (`python3 -m pip install polars`). The dev-set check also needs the organizer's starter files from the [Shopping Sessions track page](https://www.joinbuilders.org/buildathon/tracks/shopping-sessions): put the `generate` program on your PATH and run `make dev` (1 million events, seed 1), and unpack `dev-answer.zip` into `dev-answer/`.
+
 | Check | Command |
 |---|---|
 | Unit tests, including tokenizer cases at every chunk boundary | `cargo test --release --locked` |
